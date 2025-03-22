@@ -206,7 +206,7 @@ func Logout(c *gin.Context) {
 
 # Workflow de l'authentification
 
-![](file://C:\Users\Lyes\AppData\Roaming\marktext\images\2025-03-21-22-51-57-Blank%20diagram%20(1).png?msec=1742612076509)
+![Blank diagram (1)](https://github.com/user-attachments/assets/f36a4a72-edae-44fa-b667-974cfb58641a)
 
 # Ressources et documentation
 
