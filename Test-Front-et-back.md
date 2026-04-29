@@ -1,5 +1,5 @@
 # Test Front-end 
-## 1. Le cœur du système : Le Mocking de l'API
+## 1. Le Mocking de l'API
 les requêtes vers le backend : **(`http://localhost:8080`)** sont interceptées.
 
 **Structure des dossiers :**
@@ -82,15 +82,6 @@ test('Création de projet réussie', async ({ page }) => {
     await expect(page.getByText('Nouveau Projet')).toBeVisible();
 });
 ```
-
-## 4. Lancement et Débogage
-
-**Exécution :**
-```bash
-npm run test
-```
-
-
 
 # Test back-end
 
