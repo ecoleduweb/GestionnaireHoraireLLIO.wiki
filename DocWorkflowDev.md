@@ -12,6 +12,7 @@ L’application est composée de deux parties :
 | Frontend | Interface web développée avec Svelte et compilée avec Node.js / npm |
 
 Le but du workflow est d’éviter de faire le déploiement à la main sur le serveur.
+
 le workflow fait ces étapes :
 
 1. Il se connecte au serveur DEV avec SSH.
