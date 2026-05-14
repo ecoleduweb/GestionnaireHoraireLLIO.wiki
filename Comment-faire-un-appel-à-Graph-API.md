@@ -1,4 +1,4 @@
-Dans ce vidéo de 10 minutes, je vous montre les bases pour effectuer un appel aux APIs de Microsoft avec le compte d'un utilisation dans notre projet du LLIO.
+Dans ce vidéo de 10 minutes, je vous montre les bases pour effectuer un appel aux APIs de Microsoft avec le compte d'un utilisateur dans notre projet du LLIO.
 
 Je vous présente alors : 
 - Le fonctionnement global à partir du client pour faire l'appel,
